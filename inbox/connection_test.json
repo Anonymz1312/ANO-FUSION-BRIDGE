@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "task_id": "connection_test_20261223",
+  "title": "Read-only bridge connectivity check",
+  "objective": "Verify that this exact task can be received and parsed by the local bridge. Do not execute commands, modify code, install anything, access personal data, or change any production state. If reporting is already supported, acknowledge only the task_id and whether schema validation succeeded.",
+  "acceptance_cases": [
+    "The received JSON has schema_version 1 and task_id connection_test_20261223.",
+    "Acknowledge this task only; no code or production changes and no disclosure of local information."
+  ],
+  "example_only": false
+}
