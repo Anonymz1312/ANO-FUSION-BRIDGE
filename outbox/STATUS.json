@@ -1,0 +1,7 @@
+﻿{
+    "schema_version": 1,
+    "bridge": "ANO BRIDGE V1",
+    "status": "initialized",
+    "implementation_connected": false,
+    "dot_connected": false
+}

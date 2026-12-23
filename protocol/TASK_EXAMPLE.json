@@ -1,0 +1,8 @@
+﻿{
+    "schema_version": 1,
+    "task_id": "example",
+    "title": "Example task",
+    "objective": "Describe one concrete improvement",
+    "acceptance_cases": [],
+    "example_only": true
+}
