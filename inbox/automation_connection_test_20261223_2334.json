@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "task_id": "automation_connection_test_20261223_2334",
+  "title": "Scheduled bridge receipt test",
+  "objective": "Verify unattended receipt of this approved JSON message. Validate the envelope and acknowledge the task identifier only. Do not execute commands, modify code, install anything, access personal data, or alter production state.",
+  "acceptance_cases": [
+    "The existing bridge worker retrieves the committed JSON file.",
+    "The locally pinned receipt relay validates the exact task and produces only task_id and schema_validation.",
+    "A restarted relay confirms the same receipt without a duplicate write."
+  ],
+  "example_only": false
+}
